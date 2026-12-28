@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abdullah Masood | Cyber Security Portfolio</title>
+<style>
+:root{--bg:#081426;--panel:#10233e;--cyan:#49dce8;--ink:#17243a;--muted:#68778d;--pale:#f3f7fb}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.65}
+nav{height:72px;background:var(--bg);display:flex;align-items:center;justify-content:space-between;padding:0 8%;position:sticky;top:0;z-index:5}
+.logo{font-size:27px;font-weight:bold;color:white;text-decoration:none}.logo span{color:var(--cyan)}
+.links{display:flex;gap:25px}.links a{color:#e3edf8;text-decoration:none;font-size:14px}.links a:hover{color:var(--cyan)}
+.menu{display:none;background:none;border:0;color:white;font-size:25px}
+.hero{min-height:570px;padding:85px 10%;display:flex;align-items:center;justify-content:space-between;gap:40px;background:radial-gradient(circle at 80% 40%,#19496b 0,#102a49 30%,#081426 70%);color:white}
+.hero-copy{max-width:650px}.eyebrow{font-size:12px;letter-spacing:2px;font-weight:bold;color:#0b9caf}.hero .eyebrow{color:var(--cyan)}
+h1,h2,h3{line-height:1.2;margin-top:0}.hero h1{font-size:clamp(38px,5vw,65px);margin:14px 0}.hero h1 span{color:var(--cyan)}.hero h2{font-size:25px;color:#c8d8e9}.hero p:not(.eyebrow){color:#c5d3e3;max-width:570px}
+.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:27px}.btn{display:inline-block;padding:12px 20px;border-radius:7px;text-decoration:none;font-weight:bold}.primary{background:var(--cyan);color:#061426}.secondary{border:1px solid #8ca8c3;color:white}
+.art{width:270px;height:270px;flex-shrink:0;border:1px solid #3d7893;border-radius:50%;display:grid;place-items:center;position:relative;box-shadow:0 0 55px #45dce822}.shield{width:135px;height:155px;background:linear-gradient(145deg,#208aa0,#14314e);clip-path:polygon(50% 0,91% 17%,84% 72%,50% 100%,16% 72%,9% 17%);display:flex;align-items:center;justify-content:center;flex-direction:column;color:#66f0f4;font-size:48px}.shield small{font-size:10px;letter-spacing:3px}.binary{position:absolute;color:var(--cyan);font-weight:bold}.b1{top:28px;right:5px}.b2{bottom:30px;left:0}
+section{padding:78px 10%;max-width:1250px;margin:auto}.alt{max-width:none;background:var(--pale)}.heading{text-align:center;margin-bottom:35px}.heading h2{font-size:36px;margin:5px 0}
+.card{max-width:850px;margin:auto;padding:30px;background:white;border:1px solid #e4eaf1;border-radius:13px;box-shadow:0 10px 30px #0b23400b}
+.about{display:flex;gap:24px;align-items:center}.monogram{min-width:95px;height:95px;border-radius:16px;background:var(--panel);color:var(--cyan);display:grid;place-items:center;font-size:30px;font-weight:bold}.muted{color:var(--muted)}
+.timeline{border-left:4px solid var(--cyan)}.label{font-size:11px;letter-spacing:1.5px;color:#078fa3;font-weight:bold}
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.skill{padding:23px;background:white;border:1px solid #e4eaf1;border-radius:12px}.skill b{color:#079caf}.skill h3{margin:12px 0 5px}.skill p{margin:0;color:var(--muted);font-size:14px}
+.project{display:flex;gap:20px;align-items:flex-start}.project-icon{width:60px;height:60px;border-radius:12px;background:#e4f8fa;color:#078fa3;display:grid;place-items:center;font-size:30px;flex-shrink:0}.chip{display:inline-block;background:#eaf4f7;color:#17677a;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:bold;margin:10px 5px 0 0}
+.contact{background:var(--panel);color:white;text-align:center}.contact p{color:#c7d6e6}.contact strong{color:var(--cyan)}
+footer{text-align:center;background:var(--bg);color:#b6c5d6;padding:22px;font-size:13px}
+@media(max-width:800px){.hero{padding:70px 7%}.art{width:210px;height:210px}.skills{grid-template-columns:repeat(2,1fr)}section{padding:65px 7%}nav{padding:0 6%}}
+@media(max-width:600px){.menu{display:block}.links{display:none;position:absolute;top:72px;left:0;right:0;background:var(--bg);padding:18px 7%;flex-direction:column;gap:13px}.links.show{display:flex}.hero{display:block;padding:65px 7%}.art{margin:45px auto 0}.hero h1{font-size:42px}.skills{grid-template-columns:1fr}.about,.project{display:block}.monogram,.project-icon{margin-bottom:18px}.heading h2{font-size:30px}}
+</style>
+</head>
+<body>
+<nav><a class="logo" href="#home">AM<span>.</span></a><button class="menu" id="menu" aria-label="Open menu">☰</button>
+<div class="links" id="links"><a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav>
+<header class="hero" id="home"><div class="hero-copy"><p class="eyebrow">WELCOME TO MY PORTFOLIO</p><h1>Hi, I'm <span>Abdullah Masood</span></h1><h2>Cyber Security Student</h2><p>I am learning how technology works, how websites are built, and how digital systems can be protected.</p><div class="actions"><a class="btn primary" href="#about">Explore My Portfolio</a><a class="btn secondary" href="#contact">Contact Me</a></div></div><div class="art"><div class="shield">⌑<small>SECURE</small></div><span class="binary b1">&lt;/&gt;</span><span class="binary b2">0101</span></div></header>
+<section id="about"><div class="heading"><p class="eyebrow">GET TO KNOW ME</p><h2>About Me</h2></div><div class="card about"><div class="monogram">AM</div><div><h3>A curious learner in the digital world</h3><p class="muted">My name is Abdullah Masood. I am a BS Cyber Security student at Air University. I am interested in technology, cybersecurity, and web development. This portfolio introduces me and shares what I am learning.</p></div></div></section>
+<div class="alt"><section id="education"><div class="heading"><p class="eyebrow">MY ACADEMIC JOURNEY</p><h2>Education</h2></div><div class="card timeline"><p class="label">CURRENT STUDIES</p><h3>BS Cyber Security</h3><p><strong>Air University</strong></p><p class="muted">Currently studying computing, networks, programming, and information security fundamentals.</p></div></section></div>
+<section id="skills"><div class="heading"><p class="eyebrow">WHAT I'M LEARNING</p><h2>My Skills</h2></div><div class="skills"><div class="skill"><b>01</b><h3>HTML</h3><p>Building the structure of web pages.</p></div><div class="skill"><b>02</b><h3>CSS</h3><p>Styling web pages and creating layouts.</p></div><div class="skill"><b>03</b><h3>Cyber Security</h3><p>Learning digital safety and security concepts.</p></div><div class="skill"><b>04</b><h3>Programming</h3><p>Developing problem-solving skills through code.</p></div></div></section>
+<div class="alt"><section id="projects"><div class="heading"><p class="eyebrow">MY PRACTICE WORK</p><h2>Projects</h2></div><div class="card project"><div class="project-icon">⌘</div><div><p class="label">WEB DEVELOPMENT</p><h3>Personal Portfolio Website</h3><p class="muted">A responsive personal website created with HTML, CSS, and JavaScript to introduce my education, interests, and skills.</p><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span></div></div></section></div>
+<section id="contact"><div class="heading"><p class="eyebrow">LET'S CONNECT</p><h2>Contact</h2></div><div class="card contact"><h3>Thank you for visiting!</h3><p>For academic or project-related communication, add your preferred contact details here.</p><p><strong>Email:</strong> <a href="mailto:2650046@students.au.edu.pk" style="color:#49dce8;text-decoration:none">2650046@students.au.edu.pk</a></p></div></section>
+<footer>© <span id="year"></span> Abdullah Masood. Created for learning and academic practice.</footer>
+<script>
+document.getElementById('menu').addEventListener('click',()=>document.getElementById('links').classList.toggle('show'));
+document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.getElementById('links').classList.remove('show')));
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
