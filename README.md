@@ -1,23 +1,25 @@
-# Abdullah Masood - Portfolio Website
+# My Portfolio
 
-## Project Description
-A responsive personal portfolio website introducing my background, education, skills, and practice project.
+## About Me
+My name is Abdullah Masood.
+I am a BS Cyber Security student at Air University.
 
 ## Student Information
-- **Student Name:** Abdullah Masood
-- **Registration No:** Add your registration number
-- **Course:** Application of ICT Lab (CS181L)
+- Name: Abdullah Masood
+- Registration Number: 2650046
+- Course: AICT Lab
 
 ## Technologies Used
 - HTML
 - CSS
 - JavaScript
 
-## Project Features
-- Home and introduction
-- About Me
-- Education
-- Skills
-- Projects
-- Contact
-- Responsive navigation
+## Features
+- Home Section
+- About Me Section
+- Skills Section
+- Projects Section
+- Contact Section
+
+## Purpose
+This portfolio website is created as part of my AICT Lab assignment.
